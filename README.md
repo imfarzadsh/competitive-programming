@@ -13,23 +13,23 @@ Here you can find my accepted solutions to problems from various platforms. I tr
 
 ## 📊 Stats
 
-**Total Solved: 54** — `cpp`: 54
+**Total Solved: 55** — `cpp`: 55
 
 | Platforms | Solved Count | Directory Link |
 | --- | ---: | --- |
 | Codeforces | 26 | [Open](Codeforces/) |
-| CSES | 26 | [Open](CSES/) |
+| CSES | 27 | [Open](CSES/) |
 | fundamentals | 2 | [Open](fundamentals/) |
 
 ### 🕒 Last 5 pushed solutions
 
 | Problem | Directory Link |
 | --- | --- |
+| SumOfTwoValues | [Open](CSES/02.SortingAndSearching/0007-1640-SumOfTwoValues.cpp) |
 | MovieFestival | [Open](CSES/02.SortingAndSearching/0006-1629-MovieFestival.cpp) |
 | CoinCombinationsII | [Open](CSES/03.DynamicProgramming/0004-1636-CoinCombinationsII.cpp) |
 | RemovingDigits | [Open](CSES/03.DynamicProgramming/0005-1637-RemovingDigits.cpp) |
 | GridPathsI | [Open](CSES/03.DynamicProgramming/0006-1638-GridPathsI.cpp) |
-| BookShop | [Open](CSES/03.DynamicProgramming/0007-1158-BookShop.cpp) |
 
 <!-- REPO-STATS:END -->
 
