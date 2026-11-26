@@ -4,7 +4,7 @@
 
 ## 📊 Stats
 
-**Total Solved: 8** — `cpp`: 8
+**Total Solved: 9** — `cpp`: 9
 
 | Number | Problem | Directory Link |
 | ---: | --- | --- |
@@ -16,5 +16,6 @@
 | 0006 | MovieFestival | [Open](0006-1629-MovieFestival.cpp) |
 | 0007 | SumOfTwoValues | [Open](0007-1640-SumOfTwoValues.cpp) |
 | 0008 | MaximumSubarraySum | [Open](0008-1643-MaximumSubarraySum.cpp) |
+| 0009 | StickLengths | [Open](0009-1074-StickLengths.cpp) |
 
 <!-- REPO-STATS:END -->
