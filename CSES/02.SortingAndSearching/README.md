@@ -4,7 +4,7 @@
 
 ## 📊 Stats
 
-**Total Solved: 7** — `cpp`: 7
+**Total Solved: 8** — `cpp`: 8
 
 | Number | Problem | Directory Link |
 | ---: | --- | --- |
@@ -15,5 +15,6 @@
 | 0005 | RestaurantCustomers | [Open](0005-1619-RestaurantCustomers.cpp) |
 | 0006 | MovieFestival | [Open](0006-1629-MovieFestival.cpp) |
 | 0007 | SumOfTwoValues | [Open](0007-1640-SumOfTwoValues.cpp) |
+| 0008 | MaximumSubarraySum | [Open](0008-1643-MaximumSubarraySum.cpp) |
 
 <!-- REPO-STATS:END -->

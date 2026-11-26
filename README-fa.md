@@ -13,23 +13,23 @@
 
 ## 📊 Stats
 
-**Total Solved: 55** — `cpp`: 55
+**Total Solved: 56** — `cpp`: 56
 
 | Platforms | Solved Count | Directory Link |
 | --- | ---: | --- |
 | Codeforces | 26 | [Open](Codeforces/) |
-| CSES | 27 | [Open](CSES/) |
+| CSES | 28 | [Open](CSES/) |
 | fundamentals | 2 | [Open](fundamentals/) |
 
 ### 🕒 Last 5 pushed solutions
 
 | Problem | Directory Link |
 | --- | --- |
+| MaximumSubarraySum | [Open](CSES/02.SortingAndSearching/0008-1643-MaximumSubarraySum.cpp) |
 | SumOfTwoValues | [Open](CSES/02.SortingAndSearching/0007-1640-SumOfTwoValues.cpp) |
 | MovieFestival | [Open](CSES/02.SortingAndSearching/0006-1629-MovieFestival.cpp) |
 | CoinCombinationsII | [Open](CSES/03.DynamicProgramming/0004-1636-CoinCombinationsII.cpp) |
 | RemovingDigits | [Open](CSES/03.DynamicProgramming/0005-1637-RemovingDigits.cpp) |
-| GridPathsI | [Open](CSES/03.DynamicProgramming/0006-1638-GridPathsI.cpp) |
 
 <!-- REPO-STATS:END -->
 
