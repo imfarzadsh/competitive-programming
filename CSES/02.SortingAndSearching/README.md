@@ -4,7 +4,7 @@
 
 ## 📊 Stats
 
-**Total Solved: 9** — `cpp`: 9
+**Total Solved: 10** — `cpp`: 10
 
 | Number | Problem | Directory Link |
 | ---: | --- | --- |
@@ -17,5 +17,6 @@
 | 0007 | SumOfTwoValues | [Open](0007-1640-SumOfTwoValues.cpp) |
 | 0008 | MaximumSubarraySum | [Open](0008-1643-MaximumSubarraySum.cpp) |
 | 0009 | StickLengths | [Open](0009-1074-StickLengths.cpp) |
+| 0010 | MissingCoinSum | [Open](0010-2183-MissingCoinSum.cpp) |
 
 <!-- REPO-STATS:END -->
