@@ -8,13 +8,13 @@ Welcome to the **CSES Problem Set** section! This directory contains my solution
 
 ## 📊 Stats
 
-**Total Solved: 30** — `cpp`: 30
+**Total Solved: 31** — `cpp`: 31
 
 | Category | Solved Count | Directory Link |
 | --- | ---: | --- |
 | 01.IntroductoryProblems | 12 | [Open](01.IntroductoryProblems/) |
 | 02.SortingAndSearching | 10 | [Open](02.SortingAndSearching/) |
-| 03.DynamicProgramming | 7 | [Open](03.DynamicProgramming/) |
+| 03.DynamicProgramming | 8 | [Open](03.DynamicProgramming/) |
 | 04.GraphAlgorithms | 1 | [Open](04.GraphAlgorithms/) |
 
 <!-- REPO-STATS:END -->

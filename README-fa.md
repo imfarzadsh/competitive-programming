@@ -13,23 +13,23 @@
 
 ## 📊 Stats
 
-**Total Solved: 58** — `cpp`: 58
+**Total Solved: 59** — `cpp`: 59
 
 | Platforms | Solved Count | Directory Link |
 | --- | ---: | --- |
 | Codeforces | 26 | [Open](Codeforces/) |
-| CSES | 30 | [Open](CSES/) |
+| CSES | 31 | [Open](CSES/) |
 | fundamentals | 2 | [Open](fundamentals/) |
 
 ### 🕒 Last 5 pushed solutions
 
 | Problem | Directory Link |
 | --- | --- |
+| ArrayDescription | [Open](CSES/03.DynamicProgramming/0008-1746-ArrayDescription.cpp) |
 | MissingCoinSum | [Open](CSES/02.SortingAndSearching/0010-2183-MissingCoinSum.cpp) |
 | StickLengths | [Open](CSES/02.SortingAndSearching/0009-1074-StickLengths.cpp) |
 | MaximumSubarraySum | [Open](CSES/02.SortingAndSearching/0008-1643-MaximumSubarraySum.cpp) |
 | SumOfTwoValues | [Open](CSES/02.SortingAndSearching/0007-1640-SumOfTwoValues.cpp) |
-| MovieFestival | [Open](CSES/02.SortingAndSearching/0006-1629-MovieFestival.cpp) |
 
 <!-- REPO-STATS:END -->
 

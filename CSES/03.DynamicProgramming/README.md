@@ -4,7 +4,7 @@
 
 ## 📊 Stats
 
-**Total Solved: 7** — `cpp`: 7
+**Total Solved: 8** — `cpp`: 8
 
 | Number | Problem | Directory Link |
 | ---: | --- | --- |
@@ -15,5 +15,6 @@
 | 0005 | RemovingDigits | [Open](0005-1637-RemovingDigits.cpp) |
 | 0006 | GridPathsI | [Open](0006-1638-GridPathsI.cpp) |
 | 0007 | BookShop | [Open](0007-1158-BookShop.cpp) |
+| 0008 | ArrayDescription | [Open](0008-1746-ArrayDescription.cpp) |
 
 <!-- REPO-STATS:END -->
